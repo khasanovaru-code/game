@@ -1,0 +1,23 @@
+
+{
+    "coins": {
+        "name": "Монеты",
+        "rate": 1
+    },
+    "keys": {
+        "name": "Ключи",
+        "rate": 100
+    },
+    "season_tokens": {
+        "name": "Сезонные жетоны",
+        "rate": 20
+    },
+    "tickets": {
+        "name": "Билеты",
+        "rate": 50
+    },
+    "stars": {
+        "name": "Звёзды",
+        "rate": 10
+    }
+}
